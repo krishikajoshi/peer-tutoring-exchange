@@ -1,0 +1,18 @@
+target/
+data/
+*.class
+*.log
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+bin/
+
+# OS files
+.DS_Store
+Thumbs.db
